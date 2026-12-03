@@ -29,6 +29,7 @@
   --color-text-muted: #3D4048;
   --color-nr-teal-ink: var(--nr-primary-text);
   --color-nr-teal-solid: var(--nr-primary-fill);
+  --color-nr-on-solid: #FFFFFF;
   --color-nr-orange-ink: var(--nr-accent-text);
   --color-border: #15171C1F;
   --color-border-hover: #5F626A;
@@ -45,7 +46,8 @@
 .dark {
   color-scheme: dark;
   --nr-primary-text: #F5F3EE;
-  --nr-primary-fill: #1F2228;
+  --nr-primary-fill: #F5F3EE;
+  --color-nr-on-solid: #15171C;
   --nr-primary-deep: #F5F3EE;
   --nr-accent-text: #F5F3EE;
   --nr-border-strong: #9A9DA4;
@@ -73,7 +75,8 @@
   :root:not([data-theme="light"]) {
     color-scheme: dark;
     --nr-primary-text: #F5F3EE;
-    --nr-primary-fill: #1F2228;
+    --nr-primary-fill: #F5F3EE;
+    --color-nr-on-solid: #15171C;
     --nr-primary-deep: #F5F3EE;
     --nr-accent-text: #F5F3EE;
     --nr-border-strong: #9A9DA4;
@@ -102,6 +105,7 @@
   --color-nr-teal: #2563EB;
   --color-nr-teal-ink: var(--color-nr-teal-ink);
   --color-nr-teal-solid: var(--color-nr-teal-solid);
+  --color-nr-on-solid: var(--color-nr-on-solid);
   --color-nr-orange-ink: var(--color-nr-orange-ink);
   --color-nr-orange: #5F626A;
   --color-nr-grey: #5F626A;
