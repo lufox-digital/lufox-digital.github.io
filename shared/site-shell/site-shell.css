@@ -179,8 +179,8 @@ body .nr-hero {
   text-align: left;
   box-shadow: none;
 }
-html[data-theme="dark"] body .nr-hero { background: #1F2228; }
-@media (prefers-color-scheme: dark) { html:not([data-theme="light"]) body .nr-hero { background: #1F2228; } }
+@media screen { html[data-theme="dark"] body .nr-hero { background: #1F2228; } }
+@media screen and (prefers-color-scheme: dark) { html:not([data-theme="light"]) body .nr-hero { background: #1F2228; } }
 body .nr-hero::before { content: none; }
 body .nr-hero::after {
   content: "";
