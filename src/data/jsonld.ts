@@ -17,7 +17,7 @@ export function organization(): Record<string, unknown> {
   return {
     '@type': 'Organization',
     '@id': `${siteUrl}/#organization`,
-    name: 'Netresearch DTT GmbH',
+    name: 'Lufox Digital GmbH',
     url: site.company,
     logo: `${siteUrl}/img/netresearch.svg`,
     sameAs: [site.github],

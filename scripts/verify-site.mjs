@@ -252,7 +252,7 @@ for (const file of pages) {
       fail(name, 'business CTA requires a valid absolute contact URL');
       continue;
     }
-    if (target.protocol !== 'https:' || target.origin !== 'https://www.netresearch.de') {
+    if (target.protocol !== 'https:' || target.origin !== 'https://www.lufox.de') {
       fail(name, `business CTA points outside the official HTTPS contact origin: ${href}`);
     }
     const contactPath = lang === 'de' ? '/kontakt/' : '/en/contact/';
@@ -263,8 +263,8 @@ for (const file of pages) {
   }
 
   // Published language pairs keep the selected language across site boundaries.
-  for (const legalPath of lang === 'de' ? ['/impressum/', '/datenschutz/'] : ['/en/imprint/', '/en/privacy-policy/']) {
-    if (!html.includes(`href="https://www.netresearch.de${legalPath}"`)) fail(name, `missing localised legal link: ${legalPath}`);
+  for (const legalPath of lang === 'de' ? ['/impressum/', '/datenschutz/'] : ['/en/imprint/', '/en/data-protection/']) {
+    if (!html.includes(`href="https://www.lufox.de${legalPath}"`)) fail(name, `missing localised legal link: ${legalPath}`);
   }
 
   if (name === 'index.html' || name === 'de/index.html') {
