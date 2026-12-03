@@ -105,6 +105,11 @@ standalone pages. Keep the vendored copies in those repositories identical when
 changing its markup, styles or behaviour. Hosted TYPO3 manuals use their own
 platform navigation.
 
+`lufox-symbol-only.svg` is `lufox_kopf_schwarz-blau.svg` from the Lufox
+branding skill (`coding-ai/lufox-branding-skill`, `assets/logos/`), copied byte
+for byte: the logo files are trademarks of Lufox Digital GmbH and must not be
+changed. It sits on the white logo tile in both colour schemes.
+
 The build and development commands copy the public header assets automatically.
 `Nav.astro` supplies only the current locale, corresponding language routes,
 active section and contact URL. Product links belong in a separate page toolbar.
