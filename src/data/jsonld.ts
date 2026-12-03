@@ -19,7 +19,7 @@ export function organization(): Record<string, unknown> {
     '@id': `${siteUrl}/#organization`,
     name: 'Lufox Digital GmbH',
     url: site.company,
-    logo: `${siteUrl}/img/netresearch.svg`,
+    logo: `${siteUrl}/img/lufox.svg`,
     sameAs: [site.github],
   };
 }

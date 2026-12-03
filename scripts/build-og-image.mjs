@@ -27,29 +27,29 @@ function headlines() {
   return { en: matches[0], de: matches[1] };
 }
 
-const logo = readFileSync(join(ROOT, 'public/img/netresearch.svg')).toString('base64');
-const raleway = readFileSync(
-  join(ROOT, 'node_modules/@fontsource/raleway/files/raleway-latin-900-normal.woff2'),
+const logo = readFileSync(join(ROOT, 'public/img/lufox.svg')).toString('base64');
+const manrope = readFileSync(
+  join(ROOT, 'node_modules/@fontsource/manrope/files/manrope-latin-800-normal.woff2'),
 ).toString('base64');
-const openSans = readFileSync(
-  join(ROOT, 'node_modules/@fontsource/open-sans/files/open-sans-latin-400-normal.woff2'),
+const plexSans = readFileSync(
+  join(ROOT, 'node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff2'),
 ).toString('base64');
 
 function card(headline, kicker) {
   return `<!doctype html>
 <html><head><meta charset="utf-8"><style>
-  @font-face { font-family: Raleway; font-weight: 900; src: url(data:font/woff2;base64,${raleway}) format('woff2'); }
-  @font-face { font-family: 'Open Sans'; font-weight: 400; src: url(data:font/woff2;base64,${openSans}) format('woff2'); }
+  @font-face { font-family: Manrope; font-weight: 800; src: url(data:font/woff2;base64,${manrope}) format('woff2'); }
+  @font-face { font-family: 'IBM Plex Sans'; font-weight: 400; src: url(data:font/woff2;base64,${plexSans}) format('woff2'); }
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { width: 1200px; height: 630px; background: #f8f9fa; display: flex; flex-direction: column;
+  body { width: 1200px; height: 630px; background: #F5F3EE; display: flex; flex-direction: column;
          align-items: flex-start; justify-content: space-between; padding: 72px;
-         font-family: 'Open Sans', sans-serif; }
-  .bar { position: absolute; top: 0; left: 0; width: 100%; height: 10px; background: #2F99A4; }
+         font-family: 'IBM Plex Sans', sans-serif; }
+  .bar { position: absolute; top: 0; left: 0; width: 100%; height: 10px; background: #2563EB; }
   img { height: 52px; width: auto; }
-  h1 { font-family: Raleway, sans-serif; font-weight: 900; font-size: 62px; line-height: 1.1;
-       color: #1a1d2e; max-width: 1000px; letter-spacing: -0.02em; }
-  p { font-size: 26px; color: #585961; }
-  .rule { width: 120px; height: 8px; background: #FF4D00; margin-bottom: 32px; }
+  h1 { font-family: Manrope, sans-serif; font-weight: 800; font-size: 62px; line-height: 1.1;
+       color: #15171C; max-width: 1000px; letter-spacing: -0.03em; }
+  p { font-size: 26px; color: #3D4048; }
+  .rule { width: 120px; height: 8px; background: #2563EB; margin-bottom: 32px; }
 </style></head>
 <body>
   <div class="bar"></div>
@@ -60,8 +60,8 @@ function card(headline, kicker) {
 }
 
 const KICKER = {
-  en: 'netresearch.github.io — Open Source by Netresearch DTT GmbH',
-  de: 'netresearch.github.io — Open Source von Netresearch DTT GmbH',
+  en: 'netresearch.github.io — Open Source by Lufox Digital GmbH',
+  de: 'netresearch.github.io — Open Source von Lufox Digital GmbH',
 };
 
 const texts = headlines();
