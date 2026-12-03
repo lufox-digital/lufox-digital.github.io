@@ -30,7 +30,7 @@ export function website(lang: Lang): Record<string, unknown> {
     '@type': 'WebSite',
     '@id': `${siteUrl}/#website`,
     url: absolute('home', lang),
-    name: 'Netresearch Open Source',
+    name: 'Lufox Open Source',
     description: t.meta.description,
     inLanguage: languages[lang].htmlLang,
     publisher: { '@id': `${siteUrl}/#organization` },

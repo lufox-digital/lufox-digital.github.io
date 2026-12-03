@@ -110,10 +110,10 @@ export interface PageContent {
 
 const en: PageContent = {
   meta: {
-    title: 'Netresearch Open Source — TYPO3, AI infrastructure and developer tools',
+    title: 'Lufox Open Source — TYPO3, AI infrastructure and developer tools',
     description:
       'Open-source infrastructure for TYPO3, AI and digital business processes: a controllable AI stack, proven CMS and commerce components, and measured usage data.',
-    ogImageAlt: 'Netresearch Open Source portfolio',
+    ogImageAlt: 'Lufox Open Source portfolio',
   },
   nav: {
     label: 'Main navigation',
@@ -237,7 +237,7 @@ const en: PageContent = {
     releaseLabel: 'Latest release',
   },
   why: {
-    heading: 'Why Netresearch',
+    heading: 'Why Lufox',
     intro: 'Each statement below names the figure that backs it and where that figure comes from.',
     cards: [
       {
@@ -286,9 +286,9 @@ const en: PageContent = {
     secondaryCta: 'Explore the AI stack',
   },
   catalogue: {
-    title: 'All repositories — Netresearch Open Source',
+    title: 'All repositories — Lufox Open Source',
     description:
-      'The complete list of public, actively maintained Netresearch repositories, with language, latest release and star count.',
+      'The complete list of public, actively maintained Lufox repositories, with language, latest release and star count.',
     heading: 'Full repository catalogue',
     intro:
       'Every public repository that is not archived, is not a fork, has a description, and saw a push within the last two years.',
@@ -321,10 +321,10 @@ const en: PageContent = {
 
 const de: PageContent = {
   meta: {
-    title: 'Netresearch Open Source — TYPO3, KI-Infrastruktur und Entwicklerwerkzeuge',
+    title: 'Lufox Open Source — TYPO3, KI-Infrastruktur und Entwicklerwerkzeuge',
     description:
       'Open-Source-Infrastruktur für TYPO3, KI und digitale Geschäftsprozesse: ein kontrollierbarer KI-Stack, bewährte CMS- und Commerce-Komponenten und gemessene Nutzungsdaten.',
-    ogImageAlt: 'Portfolio von Netresearch Open Source',
+    ogImageAlt: 'Portfolio von Lufox Open Source',
   },
   nav: {
     label: 'Hauptnavigation',
@@ -448,7 +448,7 @@ const de: PageContent = {
     releaseLabel: 'Letzter Release',
   },
   why: {
-    heading: 'Warum Netresearch',
+    heading: 'Warum Lufox',
     intro: 'Jede Aussage unten nennt die Zahl, die sie belegt, und woher diese Zahl stammt.',
     cards: [
       {
@@ -497,9 +497,9 @@ const de: PageContent = {
     secondaryCta: 'KI-Stack entdecken',
   },
   catalogue: {
-    title: 'Alle Repositories — Netresearch Open Source',
+    title: 'Alle Repositories — Lufox Open Source',
     description:
-      'Die vollständige Liste der öffentlichen, aktiv gepflegten Repositories von Netresearch, mit Sprache, letztem Release und Sternen.',
+      'Die vollständige Liste der öffentlichen, aktiv gepflegten Repositories von Lufox, mit Sprache, letztem Release und Sternen.',
     heading: 'Vollständiger Repository-Katalog',
     intro:
       'Jedes öffentliche Repository, das nicht archiviert ist, kein Fork ist, eine Beschreibung hat und in den letzten zwei Jahren bespielt wurde.',

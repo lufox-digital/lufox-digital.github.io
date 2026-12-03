@@ -40,7 +40,7 @@ export const GET: APIRoute = () => {
     .map((project) => `- [${project.repo}](${project.url}): ${project.problem.en.trim()}`)
     .join('\n');
 
-  const body = `# Netresearch Open Source
+  const body = `# Lufox Open Source
 
 > Open-source infrastructure for TYPO3, AI and digital business processes,
 > published by Lufox Digital GmbH. This file mirrors the rendered pages; it

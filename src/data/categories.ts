@@ -15,7 +15,7 @@ export const categories: Category[] = [
     titleDe: 'KI- und Agent-Skills',
     topicMatchers: ['agent-skill', 'claude-code-skill', 'claude-code-marketplace'],
     languageMatchers: [],
-    servicePromo: 'Netresearch builds AI-powered workflows and agent integrations for enterprise teams.',
+    servicePromo: 'Lufox builds AI-powered workflows and agent integrations for enterprise teams.',
   },
   {
     id: 'cms-extensions',
@@ -23,7 +23,7 @@ export const categories: Category[] = [
     titleDe: 'CMS-Extensions',
     topicMatchers: ['typo3-extension'],
     languageMatchers: [],
-    servicePromo: 'Netresearch offers TYPO3 services for B2C and B2B including DevOps, operations, support, upgrades, and migrations.',
+    servicePromo: 'Lufox offers TYPO3 services for B2C and B2B including DevOps, operations, support, upgrades, and migrations.',
   },
   {
     id: 'ecommerce',
@@ -31,7 +31,7 @@ export const categories: Category[] = [
     titleDe: 'E-Commerce und Versand',
     topicMatchers: ['deutsche-post', 'dhl', 'magento', 'magento1', 'magento2', 'orocommerce', 'shipping', 'shopware'],
     languageMatchers: [],
-    servicePromo: 'Netresearch offers eCommerce services for B2C and B2B including DevOps, operations, support, upgrades, customizations, and migrations.',
+    servicePromo: 'Lufox offers eCommerce services for B2C and B2B including DevOps, operations, support, upgrades, customizations, and migrations.',
   },
   {
     id: 'applications',
@@ -39,7 +39,7 @@ export const categories: Category[] = [
     titleDe: 'Anwendungen',
     topicMatchers: ['application', 'webapp', 'self-service'],
     languageMatchers: [],
-    servicePromo: 'Netresearch offers custom software development for B2C and B2B including DevOps, operations, support, and consulting.',
+    servicePromo: 'Lufox offers custom software development for B2C and B2B including DevOps, operations, support, and consulting.',
   },
   {
     id: 'infrastructure',
@@ -47,7 +47,7 @@ export const categories: Category[] = [
     titleDe: 'Infrastruktur und DevOps',
     topicMatchers: ['docker', 'ansible', 'terraform', 'ci-cd', 'devops'],
     languageMatchers: ['Dockerfile', 'Jinja'],
-    servicePromo: 'Netresearch offers DevOps and infrastructure services including CI/CD, container orchestration, and cloud operations.',
+    servicePromo: 'Lufox offers DevOps and infrastructure services including CI/CD, container orchestration, and cloud operations.',
   },
   {
     id: 'developer-tools',

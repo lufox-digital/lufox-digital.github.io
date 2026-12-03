@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://netresearch.github.io/schema/project-manifest.schema.json",
-  "title": "Netresearch project manifest",
-  "description": "Machine-readable source of truth for one Netresearch open-source project. Produced by the project's own repository at build time and published at <pages-root>/project-manifest.json. Never maintained editorially in a consuming site.",
+  "title": "Lufox project manifest",
+  "description": "Machine-readable source of truth for one Lufox open-source project. Produced by the project's own repository at build time and published at <pages-root>/project-manifest.json. Never maintained editorially in a consuming site.",
   "type": "object",
   "required": [
     "manifest_version",
