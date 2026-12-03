@@ -28,7 +28,7 @@
   category: AI/Agent Skills
   description: >
     Agent Skill for intelligent Jira integration. MCP-configurable with search,
-    issue creation, sprint management, and Netresearch-specific conventions.
+    issue creation, sprint management, and Lufox-specific conventions.
 
 - name: t3x-rte_ckeditor_image
   repo: netresearch/t3x-rte_ckeditor_image

@@ -1,6 +1,6 @@
 # netresearch.github.io
 
-Portfolio and discovery hub for Netresearch Open Source, and the aggregator for
+Portfolio and discovery hub for Lufox Open Source, and the aggregator for
 the organisation's project manifests.
 
 ## Tech stack
