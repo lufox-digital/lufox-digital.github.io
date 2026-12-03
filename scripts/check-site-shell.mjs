@@ -54,7 +54,7 @@ function validateViewport(state, width, issues) {
   if (state.logo?.some((value) => value !== 44)) issues.push(`${width}px: symbol dimensions ${state.logo}`);
   if (state.locales.join() !== 'de,en') issues.push(`${width}px: language links hidden or missing`);
   if (!state.themeSize || state.themeSize.some((value) => value < 48)) issues.push(`${width}px: theme target smaller than 48px`);
-  if (!state.font?.includes('Raleway')) issues.push(`${width}px: theme control uses ${state.font}`);
+  if (!state.font?.includes('Manrope')) issues.push(`${width}px: theme control uses ${state.font}`);
   if (state.scroll > width + 1) issues.push(`${width}px: page overflows to ${state.scroll}`);
 }
 
@@ -198,7 +198,7 @@ export async function checkSiteShell(page) {
 function noScriptState(page, scheme) {
   return page.evaluate((scheme) => {
     const issues = [];
-    const expected = scheme === 'dark' ? 'rgb(20, 24, 27)' : 'rgb(255, 255, 255)';
+    const expected = scheme === 'dark' ? 'rgb(21, 23, 28)' : 'rgb(255, 255, 255)';
     const body = getComputedStyle(document.body).backgroundColor;
     const header = getComputedStyle(document.querySelector('[data-nr-shell]')).backgroundColor;
     if (body !== expected || header !== expected) issues.push(`no-JavaScript ${scheme}: body/header palette differs (${body}; ${header})`);

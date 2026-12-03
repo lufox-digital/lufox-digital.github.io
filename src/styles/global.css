@@ -1,11 +1,11 @@
 @import "tailwindcss";
 
 @variant dark (&:where(.dark, .dark *));
-@import "@fontsource/raleway/400.css";
-@import "@fontsource/raleway/700.css";
-@import "@fontsource/raleway/900.css";
-@import "@fontsource/open-sans/400.css";
-@import "@fontsource/open-sans/600.css";
+@import "@fontsource/manrope/400.css";
+@import "@fontsource/manrope/700.css";
+@import "@fontsource/manrope/800.css";
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/600.css";
 
 /* Canonical brand tokens; text roles use the documented AAA variants. */
 :root {
@@ -50,11 +50,11 @@
   --nr-accent-text: #FFB394;
   --nr-border-strong: #6B7680;
   --nr-focus: #7FD6E0;
-  --color-surface: #14181B;
+  --color-surface: #15171C;
   --color-surface-alt: #1A2024;
   --color-surface-card: #1E2429;
   --color-surface-hover: #252D33;
-  --color-surface-nav: #14181B;
+  --color-surface-nav: #15171C;
   --color-text-primary: #E8EDEF;
   --color-text-secondary: #CDD3D7;
   --color-text-muted: #CDD3D7;
@@ -63,7 +63,7 @@
   --color-glass: #1E2429;
   --color-card-shadow: transparent;
   --color-selection-fg: #FFFFFF;
-  --color-scrollbar-track: #14181B;
+  --color-scrollbar-track: #15171C;
   --color-scrollbar-thumb: #6B7680;
   --color-scrollbar-thumb-hover: #CDD3D7;
 }
@@ -78,11 +78,11 @@
     --nr-accent-text: #FFB394;
     --nr-border-strong: #6B7680;
     --nr-focus: #7FD6E0;
-    --color-surface: #14181B;
+    --color-surface: #15171C;
     --color-surface-alt: #1A2024;
     --color-surface-card: #1E2429;
     --color-surface-hover: #252D33;
-    --color-surface-nav: #14181B;
+    --color-surface-nav: #15171C;
     --color-text-primary: #E8EDEF;
     --color-text-secondary: #CDD3D7;
     --color-text-muted: #CDD3D7;
@@ -91,7 +91,7 @@
     --color-glass: #1E2429;
     --color-card-shadow: transparent;
     --color-selection-fg: #FFFFFF;
-    --color-scrollbar-track: #14181B;
+    --color-scrollbar-track: #15171C;
     --color-scrollbar-thumb: #6B7680;
     --color-scrollbar-thumb-hover: #CDD3D7;
   }
@@ -120,8 +120,8 @@
   --color-border-hover: var(--color-border-hover);
   --color-glass: var(--color-glass);
   --color-card-shadow: var(--color-card-shadow);
-  --font-heading: 'Raleway', sans-serif;
-  --font-body: 'Open Sans', sans-serif;
+  --font-heading: Manrope, "Helvetica Neue", Arial, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, sans-serif;
 }
 
 html {
@@ -172,7 +172,7 @@ html {
 body { overflow-wrap: anywhere; }
 main *, .grid > *, .flex > * { min-width: 0; }
 .text-xs, .text-\[0\.6875rem\] { font-size: .875rem; }
-button, input, select, textarea { font-family: 'Open Sans', sans-serif; }
+button, input, select, textarea { font-family: "IBM Plex Sans", system-ui, sans-serif; }
 button, input, select, textarea, [data-cta] { border-radius: 10px; }
 input, select, textarea { border: 1px solid var(--nr-border-strong); min-height:48px; }
 footer { background:#303239; --color-text-primary:#FFFFFF; --color-text-secondary:#FFFFFF; --color-text-muted:#FFFFFF; --color-nr-teal-ink:#A4E5EC; --nr-focus:#FFFFFF; }

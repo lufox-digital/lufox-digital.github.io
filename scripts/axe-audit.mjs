@@ -192,10 +192,10 @@ async function responsiveIssues(page, width) {
       .map((face) => face.family.replace(/["']/g, '').trim()),
   }));
   if (state.scroll > width + 1) issues.push(`${width}px: document grows to ${state.scroll}px`);
-  if (!state.body.includes('Open Sans') || !state.heading.includes('Raleway')) {
+  if (!state.body.includes('IBM Plex Sans') || !state.heading.includes('Manrope')) {
     issues.push(`${width}px: brand fonts not applied (${state.body}; ${state.heading})`);
   }
-  for (const family of ['Open Sans', 'Raleway']) {
+  for (const family of ['IBM Plex Sans', 'Manrope']) {
     if (!state.loadedFonts.includes(family)) issues.push(`${width}px: ${family} font face not loaded`);
   }
   return issues;
