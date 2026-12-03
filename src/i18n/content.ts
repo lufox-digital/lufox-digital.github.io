@@ -299,7 +299,7 @@ const en: PageContent = {
     sitesIntro: 'Project pages, demos and dashboards this organisation publishes.',
   },
   footer: {
-    company: 'Netresearch DTT GmbH',
+    company: 'Lufox Digital GmbH',
     contact: 'Contact',
     imprint: 'Imprint',
     privacy: 'Privacy',
@@ -510,7 +510,7 @@ const de: PageContent = {
     sitesIntro: 'Projektseiten, Demos und Dashboards, die diese Organisation veröffentlicht.',
   },
   footer: {
-    company: 'Netresearch DTT GmbH',
+    company: 'Lufox Digital GmbH',
     contact: 'Kontakt',
     imprint: 'Impressum',
     privacy: 'Datenschutz',

@@ -43,7 +43,7 @@ export const GET: APIRoute = () => {
   const body = `# Netresearch Open Source
 
 > Open-source infrastructure for TYPO3, AI and digital business processes,
-> published by Netresearch DTT GmbH. This file mirrors the rendered pages; it
+> published by Lufox Digital GmbH. This file mirrors the rendered pages; it
 > introduces no fact that is not visible on them.
 
 ## Start here
@@ -53,7 +53,7 @@ export const GET: APIRoute = () => {
 - [Full repository catalogue](${absolute('projects', 'en')}): every public repository and published project sites.
 - [Product manifests](https://netresearch.github.io/projects.json): machine-readable status and versions for every product.
 - [Manifest schema](https://netresearch.github.io/schema/project-manifest.schema.json): the JSON Schema those manifests validate against.
-- [Contact](${contactUrl('en', site.utmCampaign, 'llms')}): Netresearch DTT GmbH.
+- [Contact](${contactUrl('en', site.utmCampaign, 'llms')}): Lufox Digital GmbH.
 
 Page last reviewed: ${site.lastVerified}.
 

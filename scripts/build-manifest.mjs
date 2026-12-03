@@ -198,7 +198,7 @@ async function deriveManifest(product) {
     repository,
     documentation: `${repository}#readme`,
     demo: null,
-    support: 'https://www.netresearch.de/kontakt/',
+    support: 'https://www.lufox.de/kontakt/',
     capabilities: [],
     security_controls: [],
     cost_controls: [],

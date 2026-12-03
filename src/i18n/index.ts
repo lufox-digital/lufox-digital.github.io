@@ -53,5 +53,5 @@ export function contactUrl(lang: Lang, campaign: string, content: string): strin
     utm_content: content,
   });
   const contactPath = lang === 'de' ? '/kontakt/' : '/en/contact/';
-  return `https://www.netresearch.de${contactPath}?${params.toString()}`;
+  return `https://www.lufox.de${contactPath}?${params.toString()}`;
 }

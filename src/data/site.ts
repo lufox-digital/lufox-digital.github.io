@@ -8,13 +8,13 @@
  */
 export const site = {
   lastVerified: '2026-10-24',
-  owner: 'Netresearch DTT GmbH — Open Source Team',
+  owner: 'Lufox Digital GmbH — Open Source Team',
   /** Campaign name used in every UTM-tagged contact link on this site. */
   utmCampaign: 'portfolio',
-  contact: 'https://www.netresearch.de/kontakt/',
-  imprint: 'https://www.netresearch.de/impressum/',
-  privacy: 'https://www.netresearch.de/datenschutz/',
-  company: 'https://www.netresearch.de/',
+  contact: 'https://www.lufox.de/kontakt/',
+  imprint: 'https://www.lufox.de/impressum/',
+  privacy: 'https://www.lufox.de/datenschutz/',
+  company: 'https://www.lufox.de/',
   github: 'https://github.com/netresearch',
 } as const;
 
