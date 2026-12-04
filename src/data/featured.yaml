@@ -1,5 +1,5 @@
 - name: ofelia
-  repo: netresearch/ofelia
+  repo: lufox-digital/ofelia
   category: Infrastructure & DevOps
   description: >
     Docker job scheduler — crontab for containers. Features DAG-based execution
@@ -13,7 +13,7 @@
       label: pkg.go.dev
 
 - name: go-cron
-  repo: netresearch/go-cron
+  repo: lufox-digital/go-cron
   category: Libraries & SDKs
   description: >
     Go cron job scheduler — drop-in replacement for robfig/cron with DAG engine,
@@ -24,14 +24,14 @@
       label: pkg.go.dev
 
 - name: jira-skill
-  repo: netresearch/jira-skill
+  repo: lufox-digital/jira-skill
   category: AI/Agent Skills
   description: >
     Agent Skill for intelligent Jira integration. MCP-configurable with search,
     issue creation, sprint management, and Lufox-specific conventions.
 
 - name: t3x-rte_ckeditor_image
-  repo: netresearch/t3x-rte_ckeditor_image
+  repo: lufox-digital/t3x-rte_ckeditor_image
   category: CMS Extensions
   description: >
     Image support in CKEditor for the TYPO3 ecosystem. Adds image handling
@@ -45,14 +45,14 @@
       label: Packagist
 
 - name: timetracker
-  repo: netresearch/timetracker
+  repo: lufox-digital/timetracker
   category: Applications
   description: >
     Extensive time tracking solution with Jira integration, reporting,
     user management, and CSV export. Built on Symfony.
 
 - name: dhl/shipping-m2
-  repo: netresearch/dhl-shipping-m2
+  repo: lufox-digital/dhl-shipping-m2
   category: eCommerce & Shipping
   description: >
     DHL & Deutsche Post Shipping integration for Magento 2 featuring 
@@ -65,11 +65,11 @@
      url: https://commercemarketplace.adobe.com/dhl-shipping-m2.html
      label: Adobe Marketplace
    - type: github
-     url: https://github.com/netresearch/dhl-shipping-m2
+     url: https://github.com/lufox-digital/dhl-shipping-m2
      label: dhl/shipping-m2
 
 - name: t3x-contexts
-  repo: netresearch/t3x-contexts
+  repo: lufox-digital/t3x-contexts
   category: CMS Extensions
   description: >
     Multi-channel contexts for TYPO3 — control record visibility based on
@@ -83,14 +83,14 @@
       url: https://packagist.org/packages/netresearch/contexts
       label: Packagist
     - type: github
-      url: https://github.com/netresearch/t3x-contexts_geolocation
+      url: https://github.com/lufox-digital/t3x-contexts_geolocation
       label: t3x-contexts_geolocation
     - type: github
-      url: https://github.com/netresearch/t3x-contexts_wurfl
+      url: https://github.com/lufox-digital/t3x-contexts_wurfl
       label: t3x-contexts_wurfl
 
 - name: t3x-cowriter
-  repo: netresearch/t3x-cowriter
+  repo: lufox-digital/t3x-cowriter
   category: CMS Extensions
   description: >
     AI-powered content generation for TYPO3's CKEditor 5. Generates and
@@ -104,7 +104,7 @@
       label: Packagist
 
 - name: t3x-nr-llm
-  repo: netresearch/t3x-nr-llm
+  repo: lufox-digital/t3x-nr-llm
   category: CMS Extensions
   description: >
     LLM integration framework for TYPO3 — provides a unified API for
@@ -118,7 +118,7 @@
       label: Packagist
 
 - name: t3x-nr-vault
-  repo: netresearch/t3x-nr-vault
+  repo: lufox-digital/t3x-nr-vault
   category: CMS Extensions
   description: >
     HashiCorp Vault integration for TYPO3 — securely fetch and inject
@@ -132,7 +132,7 @@
       label: Packagist
 
 - name: t3x-nr-passkeys-be
-  repo: netresearch/t3x-nr-passkeys-be
+  repo: lufox-digital/t3x-nr-passkeys-be
   category: CMS Extensions
   description: >
     WebAuthn/Passkey authentication for TYPO3 backend users. Enables
@@ -146,7 +146,7 @@
       label: Packagist
 
 - name: t3x-nr-image-optimize
-  repo: netresearch/t3x-nr-image-optimize
+  repo: lufox-digital/t3x-nr-image-optimize
   category: CMS Extensions
   description: >
     Automatic image optimization for TYPO3. Compresses and converts images

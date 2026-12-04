@@ -15,9 +15,9 @@
 # API can answer that question.
 
 - id: nr-vault
-  repo: netresearch/t3x-nr-vault
+  repo: lufox-digital/t3x-nr-vault
   # No product page of its own: the hub reads the repository directly.
-  page: https://github.com/netresearch/t3x-nr-vault
+  page: https://github.com/lufox-digital/t3x-nr-vault
   stack_layer: security-identity
   stage_from_extension: true
   role:
@@ -40,7 +40,7 @@
     de: Speichert verschlüsselte Secrets und gibt sie an berechtigte Aufrufer frei. Trifft keine KI-Entscheidung und speichert keine fachliche Wissensbasis.
 
 - id: nr-llm
-  repo: netresearch/t3x-nr-llm
+  repo: lufox-digital/t3x-nr-llm
   page: https://lufox-digital.github.io/t3x-nr-llm/
   pages_url: https://lufox-digital.github.io/t3x-nr-llm/
   stack_layer: control-plane
@@ -67,7 +67,7 @@
     de: Zentralisiert die Kontrolle. Modellrisiken des gewählten Providers bleiben bei Provider und Betreiber.
 
 - id: nr-browser-ai
-  repo: netresearch/t3x-nr-browser-ai
+  repo: lufox-digital/t3x-nr-browser-ai
   page: https://lufox-digital.github.io/t3x-nr-browser-ai/
   pages_url: https://lufox-digital.github.io/t3x-nr-browser-ai/
   stack_layer: assistance-agents
@@ -92,7 +92,7 @@
     de: Läuft nur auf unterstützten Desktop-Browsern mit ausreichender Hardware. Alle anderen Besucher brauchen den statischen Fallback.
 
 - id: nr-mcp-agent
-  repo: netresearch/t3x-nr-mcp-agent
+  repo: lufox-digital/t3x-nr-mcp-agent
   page: https://lufox-digital.github.io/t3x-nr-mcp-agent/
   pages_url: https://lufox-digital.github.io/t3x-nr-mcp-agent/
   stack_layer: assistance-agents
@@ -117,9 +117,9 @@
     de: Alpha. Für kontrollierte Evaluierung, nicht für unbeaufsichtigten Produktivbetrieb.
 
 - id: nr-passkeys-be
-  repo: netresearch/t3x-nr-passkeys-be
+  repo: lufox-digital/t3x-nr-passkeys-be
   # No product page of its own: the hub reads the repository directly.
-  page: https://github.com/netresearch/t3x-nr-passkeys-be
+  page: https://github.com/lufox-digital/t3x-nr-passkeys-be
   stack_layer: security-identity
   stage_from_extension: true
   role:
@@ -142,9 +142,9 @@
     de: Authentifiziert Personen. Es vergibt keine Rechte, die der Backend-Nutzer nicht schon hatte.
 
 - id: nr-passkeys-fe
-  repo: netresearch/t3x-nr-passkeys-fe
+  repo: lufox-digital/t3x-nr-passkeys-fe
   # No product page of its own: the hub reads the repository directly.
-  page: https://github.com/netresearch/t3x-nr-passkeys-fe
+  page: https://github.com/lufox-digital/t3x-nr-passkeys-fe
   stack_layer: security-identity
   stage_from_extension: true
   role:
@@ -165,8 +165,8 @@
     de: Authentifiziert Personen. Autorisierung und Datenzugriff bleiben bei den Regeln der Seite.
 
 - id: cowriter
-  repo: netresearch/t3x-cowriter
-  page: https://github.com/netresearch/t3x-cowriter
+  repo: lufox-digital/t3x-cowriter
+  page: https://github.com/lufox-digital/t3x-cowriter
   stack_layer: content
   stage_from_extension: true
   role:
@@ -183,8 +183,8 @@
     de: Liefert Vorschläge; Faktenprüfung und Veröffentlichung bleiben Aufgabe der Redaktion.
 
 - id: nr-repurpose
-  repo: netresearch/t3x-nr-repurpose
-  page: https://github.com/netresearch/t3x-nr-repurpose
+  repo: lufox-digital/t3x-nr-repurpose
+  page: https://github.com/lufox-digital/t3x-nr-repurpose
   stack_layer: content
   stage_from_extension: true
   role:
@@ -201,8 +201,8 @@
     de: Alpha. Erzeugte Entwürfe brauchen redaktionelle Prüfung; externe Kanalausspielung ist eine eigene Integration.
 
 - id: nr-landingpage
-  repo: netresearch/nr-landingpage
-  page: https://github.com/netresearch/nr-landingpage
+  repo: lufox-digital/nr-landingpage
+  page: https://github.com/lufox-digital/nr-landingpage
   stack_layer: content
   stage_from_extension: true
   role:
