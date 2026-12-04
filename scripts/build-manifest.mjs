@@ -184,7 +184,7 @@ async function deriveManifest(product) {
   return {
     manifest_version: 1,
     name: repoName.replace(/^t3x-/, ''),
-    // A product without a page has no path below netresearch.github.io.
+    // A product without a page has no path below lufox-digital.github.io.
     slug: product.pages_url ? new URL(product.pages_url).pathname : null,
     ...state,
     latest_release: latestRelease,
@@ -258,7 +258,7 @@ async function main() {
 
   const output = {
     generated_at: new Date().toISOString(),
-    schema: 'https://netresearch.github.io/schema/project-manifest.schema.json',
+    schema: 'https://lufox-digital.github.io/schema/project-manifest.schema.json',
     products: entries,
   };
 

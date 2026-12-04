@@ -20,7 +20,7 @@ interface Props {
 const { lang, route, title, description, jsonLd = [], notFound = false } = Astro.props as Props;
 const t = useContent(lang);
 const canonical = notFound ? null : absolute(route, lang);
-const ogImageUrl = new URL(ogImage[lang], 'https://netresearch.github.io').toString();
+const ogImageUrl = new URL(ogImage[lang], 'https://lufox-digital.github.io').toString();
 
 const graph = jsonLd.length
   ? { '@context': 'https://schema.org', '@graph': jsonLd }

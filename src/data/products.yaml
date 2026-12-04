@@ -41,8 +41,8 @@
 
 - id: nr-llm
   repo: netresearch/t3x-nr-llm
-  page: https://netresearch.github.io/t3x-nr-llm/
-  pages_url: https://netresearch.github.io/t3x-nr-llm/
+  page: https://lufox-digital.github.io/t3x-nr-llm/
+  pages_url: https://lufox-digital.github.io/t3x-nr-llm/
   stack_layer: control-plane
   stage_fallback: beta
   primary: true
@@ -68,8 +68,8 @@
 
 - id: nr-browser-ai
   repo: netresearch/t3x-nr-browser-ai
-  page: https://netresearch.github.io/t3x-nr-browser-ai/
-  pages_url: https://netresearch.github.io/t3x-nr-browser-ai/
+  page: https://lufox-digital.github.io/t3x-nr-browser-ai/
+  pages_url: https://lufox-digital.github.io/t3x-nr-browser-ai/
   stack_layer: assistance-agents
   stage_fallback: beta
   role:
@@ -93,8 +93,8 @@
 
 - id: nr-mcp-agent
   repo: netresearch/t3x-nr-mcp-agent
-  page: https://netresearch.github.io/t3x-nr-mcp-agent/
-  pages_url: https://netresearch.github.io/t3x-nr-mcp-agent/
+  page: https://lufox-digital.github.io/t3x-nr-mcp-agent/
+  pages_url: https://lufox-digital.github.io/t3x-nr-mcp-agent/
   stack_layer: assistance-agents
   stage_fallback: alpha
   role:

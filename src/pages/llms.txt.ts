@@ -51,8 +51,8 @@ export const GET: APIRoute = () => {
 - [Portfolio (English)](${absolute('home', 'en')}): the AI stack, measured activity and the curated portfolio.
 - [Portfolio (Deutsch)](${absolute('home', 'de')}): same content in German.
 - [Full repository catalogue](${absolute('projects', 'en')}): every public repository and published project sites.
-- [Product manifests](https://netresearch.github.io/projects.json): machine-readable status and versions for every product.
-- [Manifest schema](https://netresearch.github.io/schema/project-manifest.schema.json): the JSON Schema those manifests validate against.
+- [Product manifests](https://lufox-digital.github.io/projects.json): machine-readable status and versions for every product.
+- [Manifest schema](https://lufox-digital.github.io/schema/project-manifest.schema.json): the JSON Schema those manifests validate against.
 - [Contact](${contactUrl('en', site.utmCampaign, 'llms')}): Lufox Digital GmbH.
 
 Page last reviewed: ${site.lastVerified}.

@@ -4,13 +4,13 @@ import type { Lang } from '../i18n';
 
 /** Only localise published language pairs we maintain and have verified. */
 const LOCALIZED_PAGES: Record<string, Record<Lang, string>> = {
-  'https://netresearch.github.io/': { en: '', de: 'de/' },
-  'https://netresearch.github.io/modularer-ki-stack-page/': { en: 'en/', de: '' },
-  'https://netresearch.github.io/maint/': { en: '', de: 'de/' },
-  'https://netresearch.github.io/t3x-nr-browser-ai/': { en: '', de: 'de/' },
-  'https://netresearch.github.io/t3x-nr-mcp-agent/': { en: '', de: 'de/' },
-  'https://netresearch.github.io/t3x-nr-llm/': { en: 'en/', de: 'de/' },
-  'https://netresearch.github.io/claude-code-marketplace/': { en: 'en/', de: 'de/' },
+  'https://lufox-digital.github.io/': { en: '', de: 'de/' },
+  'https://lufox-digital.github.io/modularer-ki-stack-page/': { en: 'en/', de: '' },
+  'https://lufox-digital.github.io/maint/': { en: '', de: 'de/' },
+  'https://lufox-digital.github.io/t3x-nr-browser-ai/': { en: '', de: 'de/' },
+  'https://lufox-digital.github.io/t3x-nr-mcp-agent/': { en: '', de: 'de/' },
+  'https://lufox-digital.github.io/t3x-nr-llm/': { en: 'en/', de: 'de/' },
+  'https://lufox-digital.github.io/claude-code-marketplace/': { en: 'en/', de: 'de/' },
 };
 
 export function publishedPageUrl(url: string, lang: Lang): string {
@@ -28,7 +28,7 @@ export function publishedPageUrl(url: string, lang: Lang): string {
 export interface LivePage {
   name: string;
   description: string;
-  /** Canonical published URL (custom domain or netresearch.github.io path). */
+  /** Canonical published URL (custom domain or lufox-digital.github.io path). */
   url: string;
   /** Source repository URL. */
   repoUrl: string;

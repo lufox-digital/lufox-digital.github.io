@@ -60,8 +60,8 @@ function card(headline, kicker) {
 }
 
 const KICKER = {
-  en: 'netresearch.github.io — Open Source by Lufox Digital GmbH',
-  de: 'netresearch.github.io — Open Source von Lufox Digital GmbH',
+  en: 'lufox-digital.github.io — Open Source by Lufox Digital GmbH',
+  de: 'lufox-digital.github.io — Open Source von Lufox Digital GmbH',
 };
 
 const texts = headlines();

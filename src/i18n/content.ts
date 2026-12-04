@@ -143,7 +143,7 @@ const en: PageContent = {
         answer:
           'The modular AI stack separates secrets, control plane, assistance and channels, so each layer can be replaced on its own.',
         linkLabel: 'Modular AI stack',
-        href: 'https://netresearch.github.io/modularer-ki-stack-page/en/',
+        href: 'https://lufox-digital.github.io/modularer-ki-stack-page/en/',
       },
       {
         id: 'developers',
@@ -152,7 +152,7 @@ const en: PageContent = {
         answer:
           'nr-llm centralises providers, keys, caching, streaming, tool calling and error handling behind one injectable service.',
         linkLabel: 'nr-llm for developers',
-        href: 'https://netresearch.github.io/t3x-nr-llm/en/',
+        href: 'https://lufox-digital.github.io/t3x-nr-llm/en/',
       },
       {
         id: 'security',
@@ -161,7 +161,7 @@ const en: PageContent = {
         answer:
           'Encrypted key storage, per-capability permissions, per-user budgets, approval-gated write tools and an audit trail — described control by control.',
         linkLabel: 'Governance and security',
-        href: 'https://netresearch.github.io/t3x-nr-llm/en/security/',
+        href: 'https://lufox-digital.github.io/t3x-nr-llm/en/security/',
       },
       {
         id: 'editorial',
@@ -170,7 +170,7 @@ const en: PageContent = {
         answer:
           'A backend agent that reads by default and pauses for human approval before it writes — plus an on-device assistant for page-level questions.',
         linkLabel: 'Backend agent',
-        href: 'https://netresearch.github.io/t3x-nr-mcp-agent/',
+        href: 'https://lufox-digital.github.io/t3x-nr-mcp-agent/',
       },
     ],
   },
@@ -189,7 +189,7 @@ const en: PageContent = {
     repositoryNote:
       'No product page of its own. Release and version come straight from the repository; the maturity is the portfolio’s assessment.',
     stackLink: 'How the layers fit together',
-    stackLinkHref: 'https://netresearch.github.io/modularer-ki-stack-page/en/',
+    stackLinkHref: 'https://lufox-digital.github.io/modularer-ki-stack-page/en/',
   },
   impact: {
     heading: 'Measured activity',
@@ -354,7 +354,7 @@ const de: PageContent = {
         answer:
           'Der modulare KI-Stack trennt Secrets, Control-Plane, Assistenz und Kanäle, sodass jede Schicht für sich austauschbar bleibt.',
         linkLabel: 'Modularer KI-Stack',
-        href: 'https://netresearch.github.io/modularer-ki-stack-page/',
+        href: 'https://lufox-digital.github.io/modularer-ki-stack-page/',
       },
       {
         id: 'developers',
@@ -363,7 +363,7 @@ const de: PageContent = {
         answer:
           'nr-llm bündelt Provider, Schlüssel, Caching, Streaming, Tool-Aufrufe und Fehlerbehandlung hinter einem injizierbaren Service.',
         linkLabel: 'nr-llm für Entwicklung',
-        href: 'https://netresearch.github.io/t3x-nr-llm/de/',
+        href: 'https://lufox-digital.github.io/t3x-nr-llm/de/',
       },
       {
         id: 'security',
@@ -372,7 +372,7 @@ const de: PageContent = {
         answer:
           'Verschlüsselte Schlüsselablage, Berechtigungen je Fähigkeit, Budgets je Nutzer, freigabepflichtige Schreibwerkzeuge und ein Audit-Verlauf – Kontrolle für Kontrolle beschrieben.',
         linkLabel: 'Governance und Sicherheit',
-        href: 'https://netresearch.github.io/t3x-nr-llm/de/security/',
+        href: 'https://lufox-digital.github.io/t3x-nr-llm/de/security/',
       },
       {
         id: 'editorial',
@@ -381,7 +381,7 @@ const de: PageContent = {
         answer:
           'Ein Backend-Agent, der standardmäßig liest und vor jedem Schreibvorgang auf eine menschliche Freigabe wartet – dazu ein On-Device-Assistent für Fragen zur aufgerufenen Seite.',
         linkLabel: 'Backend-Agent',
-        href: 'https://netresearch.github.io/t3x-nr-mcp-agent/de/',
+        href: 'https://lufox-digital.github.io/t3x-nr-mcp-agent/de/',
       },
     ],
   },
@@ -400,7 +400,7 @@ const de: PageContent = {
     repositoryNote:
       'Keine eigene Produktseite. Release und Version kommen direkt aus dem Repository; der Reifegrad ist die Einschätzung des Portfolios.',
     stackLink: 'Wie die Schichten zusammenspielen',
-    stackLinkHref: 'https://netresearch.github.io/modularer-ki-stack-page/',
+    stackLinkHref: 'https://lufox-digital.github.io/modularer-ki-stack-page/',
   },
   impact: {
     heading: 'Gemessene Aktivität',

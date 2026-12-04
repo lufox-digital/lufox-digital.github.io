@@ -209,7 +209,7 @@ function classifyBadge(alt, url) {
  * Fetch every org repo that publishes a GitHub Pages site, independent of the
  * repo-card filters (archived / no-description / stale), so long-lived live
  * sites still appear. Resolves the canonical URL (custom domain or
- * netresearch.github.io path) via the per-repo Pages API.
+ * lufox-digital.github.io path) via the per-repo Pages API.
  */
 function fetchLivePages() {
   const raw = execSync(
@@ -225,18 +225,18 @@ function fetchLivePages() {
     .filter(Boolean)
     .map((line) => JSON.parse(line))
     // Skip the org root repo — that's this very site.
-    .filter((r) => r.name !== 'netresearch.github.io')
+    .filter((r) => r.name !== 'lufox-digital.github.io')
     .map((r) => {
       const page = {
         name: r.name,
         description: r.description || '',
         repoUrl: r.html_url,
         pushed_at: r.pushed_at,
-        url: `https://netresearch.github.io/${r.name}/`,
+        url: `https://lufox-digital.github.io/${r.name}/`,
       };
 
       // Resolve the authoritative Pages URL (honours custom CNAMEs and the
-      // org root page at netresearch.github.io/).
+      // org root page at lufox-digital.github.io/).
       try {
         const info = JSON.parse(
           execSync(`gh api repos/lufox-digital/${r.name}/pages`, {
