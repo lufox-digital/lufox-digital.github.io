@@ -283,7 +283,7 @@ for (const file of pages) {
       '/t3x-nr-llm/': { en: 'en/', de: 'de/' },
       '/claude-code-marketplace/': { en: 'en/', de: 'de/' },
     };
-    for (const [, href] of publishedSites.matchAll(/href="(https:\/\/netresearch\.github\.io\/[^"]*)"/g)) {
+    for (const [, href] of publishedSites.matchAll(/href="(https:\/\/lufox-digital\.github\.io\/[^"]*)"/g)) {
       const actualPath = new URL(href).pathname;
       for (const [basePath, suffix] of Object.entries(languagePaths)) {
         if (!actualPath.startsWith(basePath)) continue;
