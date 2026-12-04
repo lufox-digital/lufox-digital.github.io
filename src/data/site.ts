@@ -15,7 +15,7 @@ export const site = {
   imprint: 'https://www.lufox.de/impressum/',
   privacy: 'https://www.lufox.de/datenschutz/',
   company: 'https://www.lufox.de/',
-  github: 'https://github.com/netresearch',
+  github: 'https://github.com/lufox-digital',
 } as const;
 
 /** Copy older than this fails the build rather than quietly ageing on the page. */
