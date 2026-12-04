@@ -1,4 +1,4 @@
-# netresearch.github.io
+# lufox-digital.github.io
 
 Portfolio and discovery hub for Lufox Open Source, and the aggregator for
 the organisation's project manifests.
@@ -42,7 +42,7 @@ before the site build.
 | Fact on the page | Source | Produced by |
 | --- | --- | --- |
 | Product status and versions | each product's `project-manifest.json` | `scripts/build-manifest.mjs` |
-| Impact figures | `https://netresearch.github.io/maint/data/latest.json` | `scripts/fetch-impact.mjs` |
+| Impact figures | `https://lufox-digital.github.io/maint/data/latest.json` | `scripts/fetch-impact.mjs` |
 | Repository metadata, releases | GitHub API | `scripts/fetch-repos.mjs` |
 | Portfolio framing, review date | `src/data/products.yaml`, `src/data/curated.yaml`, `src/data/site.ts` | edited by hand |
 | Social card headline | `src/i18n/content.ts` | `scripts/build-og-image.mjs` |
@@ -61,10 +61,10 @@ Every product repository publishes `project-manifest.json` at its Pages root,
 generated from its own release data. The canonical schema lives here:
 
 - `public/schema/project-manifest.schema.json`
-- published at <https://netresearch.github.io/schema/project-manifest.schema.json>
+- published at <https://lufox-digital.github.io/schema/project-manifest.schema.json>
 
 `scripts/build-manifest.mjs` collects them into
-<https://netresearch.github.io/projects.json>, which the other sites consume.
+<https://lufox-digital.github.io/projects.json>, which the other sites consume.
 
 A product that does not publish a manifest yet is *derived* from the GitHub API
 plus the `stage_fallback` in `src/data/products.yaml` (or the release tag’s declared extension state, where a product sets `stage_from_extension`), marked

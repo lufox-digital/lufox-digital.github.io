@@ -4,13 +4,13 @@ import type { Lang } from '../i18n';
 
 /** Only localise published language pairs we maintain and have verified. */
 const LOCALIZED_PAGES: Record<string, Record<Lang, string>> = {
-  'https://netresearch.github.io/': { en: '', de: 'de/' },
-  'https://netresearch.github.io/modularer-ki-stack-page/': { en: 'en/', de: '' },
-  'https://netresearch.github.io/maint/': { en: '', de: 'de/' },
-  'https://netresearch.github.io/t3x-nr-browser-ai/': { en: '', de: 'de/' },
-  'https://netresearch.github.io/t3x-nr-mcp-agent/': { en: '', de: 'de/' },
-  'https://netresearch.github.io/t3x-nr-llm/': { en: 'en/', de: 'de/' },
-  'https://netresearch.github.io/claude-code-marketplace/': { en: 'en/', de: 'de/' },
+  'https://lufox-digital.github.io/': { en: '', de: 'de/' },
+  'https://lufox-digital.github.io/modularer-ki-stack-page/': { en: 'en/', de: '' },
+  'https://lufox-digital.github.io/maint/': { en: '', de: 'de/' },
+  'https://lufox-digital.github.io/t3x-nr-browser-ai/': { en: '', de: 'de/' },
+  'https://lufox-digital.github.io/t3x-nr-mcp-agent/': { en: '', de: 'de/' },
+  'https://lufox-digital.github.io/t3x-nr-llm/': { en: 'en/', de: 'de/' },
+  'https://lufox-digital.github.io/claude-code-marketplace/': { en: 'en/', de: 'de/' },
 };
 
 export function publishedPageUrl(url: string, lang: Lang): string {
@@ -21,14 +21,14 @@ export function publishedPageUrl(url: string, lang: Lang): string {
   }
   // The marketplace enforces an EN/DE pair for every published skill detail.
   // Keep its slug and any query/fragment; do not infer routes for other sites.
-  const skillDetail = /^(https:\/\/netresearch\.github\.io\/claude-code-marketplace\/)(?:en|de)(\/skills\/[a-z0-9-]+\/(?:[?#].*)?)$/.exec(url);
+  const skillDetail = /^(https:\/\/lufox-digital\.github\.io\/claude-code-marketplace\/)(?:en|de)(\/skills\/[a-z0-9-]+\/(?:[?#].*)?)$/.exec(url);
   return skillDetail ? `${skillDetail[1]}${lang}${skillDetail[2]}` : url;
 }
 
 export interface LivePage {
   name: string;
   description: string;
-  /** Canonical published URL (custom domain or netresearch.github.io path). */
+  /** Canonical published URL (custom domain or lufox-digital.github.io path). */
   url: string;
   /** Source repository URL. */
   repoUrl: string;

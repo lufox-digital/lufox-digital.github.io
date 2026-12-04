@@ -217,9 +217,9 @@ for (const file of pages) {
   const ogImage = headValue(html, 'ogImage');
   if (!ogImage) {
     fail(name, 'no og:image');
-  } else if (ogImage.startsWith('https://netresearch.github.io/')) {
+  } else if (ogImage.startsWith('https://lufox-digital.github.io/')) {
     // A social card that 404s is worse than none: the preview renders blank.
-    const local = ogImage.replace('https://netresearch.github.io/', '');
+    const local = ogImage.replace('https://lufox-digital.github.io/', '');
     if (!existsSync(join(DIST, local))) fail(name, `og:image does not exist: ${ogImage}`);
   }
   if (!headValue(html, 'twitterCard')) fail(name, 'no twitter:card');
@@ -270,7 +270,7 @@ for (const file of pages) {
   if (name === 'index.html' || name === 'de/index.html') {
     const impactPath = lang === 'de' ? '/maint/de/' : '/maint/';
     const impactSection = html.match(/<section\b[^>]*\bid="impact"[^>]*>([\s\S]*?)<\/section>/)?.[1] ?? '';
-    if (!impactSection.includes(`href="https://netresearch.github.io${impactPath}"`)) fail(name, 'impact source link does not preserve the selected language');
+    if (!impactSection.includes(`href="https://lufox-digital.github.io${impactPath}"`)) fail(name, 'impact source link does not preserve the selected language');
   }
 
   const publishedSites = html.match(/<section\b[^>]*\bid="published-sites"[^>]*>([\s\S]*?)<\/section>/)?.[1];
@@ -283,7 +283,7 @@ for (const file of pages) {
       '/t3x-nr-llm/': { en: 'en/', de: 'de/' },
       '/claude-code-marketplace/': { en: 'en/', de: 'de/' },
     };
-    for (const [, href] of publishedSites.matchAll(/href="(https:\/\/netresearch\.github\.io\/[^"]*)"/g)) {
+    for (const [, href] of publishedSites.matchAll(/href="(https:\/\/lufox-digital\.github\.io\/[^"]*)"/g)) {
       const actualPath = new URL(href).pathname;
       for (const [basePath, suffix] of Object.entries(languagePaths)) {
         if (!actualPath.startsWith(basePath)) continue;

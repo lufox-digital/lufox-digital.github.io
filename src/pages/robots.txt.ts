@@ -18,18 +18,18 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://netresearch.github.io/sitemap.xml
-Sitemap: https://netresearch.github.io/modularer-ki-stack-page/sitemap.xml
-Sitemap: https://netresearch.github.io/maint/sitemap.xml
-Sitemap: https://netresearch.github.io/t3x-nr-browser-ai/sitemap.xml
-Sitemap: https://netresearch.github.io/t3x-nr-mcp-agent/sitemap.xml
-Sitemap: https://netresearch.github.io/t3x-nr-llm/sitemap.xml
-Sitemap: https://netresearch.github.io/claude-code-marketplace/sitemap.xml
+Sitemap: https://lufox-digital.github.io/sitemap.xml
+Sitemap: https://lufox-digital.github.io/modularer-ki-stack-page/sitemap.xml
+Sitemap: https://lufox-digital.github.io/maint/sitemap.xml
+Sitemap: https://lufox-digital.github.io/t3x-nr-browser-ai/sitemap.xml
+Sitemap: https://lufox-digital.github.io/t3x-nr-mcp-agent/sitemap.xml
+Sitemap: https://lufox-digital.github.io/t3x-nr-llm/sitemap.xml
+Sitemap: https://lufox-digital.github.io/claude-code-marketplace/sitemap.xml
 
 # Machine-readable orientation for assistants. Convenience endpoints, not a
 # ranking mechanism and not a standard.
-# https://netresearch.github.io/llms.txt
-# https://netresearch.github.io/projects.json
+# https://lufox-digital.github.io/llms.txt
+# https://lufox-digital.github.io/projects.json
 `;
 
   return new Response(body, {

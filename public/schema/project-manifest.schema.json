@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://netresearch.github.io/schema/project-manifest.schema.json",
+  "$id": "https://lufox-digital.github.io/schema/project-manifest.schema.json",
   "title": "Lufox project manifest",
   "description": "Machine-readable source of truth for one Lufox open-source project. Produced by the project's own repository at build time and published at <pages-root>/project-manifest.json. Never maintained editorially in a consuming site.",
   "type": "object",
@@ -32,7 +32,7 @@
         "null"
       ],
       "pattern": "^/[a-z0-9./_-]*$",
-      "description": "Canonical path of the product page below https://netresearch.github.io, e.g. '/t3x-nr-llm/'. Null for a project that has no page of its own \u2014 the hub then links to its repository."
+      "description": "Canonical path of the product page below https://lufox-digital.github.io, e.g. '/t3x-nr-llm/'. Null for a project that has no page of its own \u2014 the hub then links to its repository."
     },
     "stage": {
       "enum": [

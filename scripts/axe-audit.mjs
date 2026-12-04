@@ -253,7 +253,7 @@ async function auditPage(browser, port, route, scheme) {
         id: 'asset-not-served',
         impact: 'critical',
         help: 'Every asset the page requests must be served — an unstyled page passes for the wrong reason',
-        helpUrl: 'https://github.com/netresearch/netresearch.github.io/blob/main/scripts/axe-audit.mjs',
+        helpUrl: 'https://github.com/lufox-digital/lufox-digital.github.io/blob/main/scripts/axe-audit.mjs',
         nodes: broken.map((entry) => ({ target: [entry], failureSummary: '' })),
       },
     });

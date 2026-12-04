@@ -4,7 +4,7 @@
  * The hub renders impact numbers statically, and it renders exactly the numbers
  * the dashboard published — there is no second measurement and no second
  * definition. Every figure the hub shows must be traceable to
- * https://netresearch.github.io/maint/data/latest.json.
+ * https://lufox-digital.github.io/maint/data/latest.json.
  *
  * The output is a build artefact and is not committed. If the dashboard is
  * unreachable the build fails rather than shipping a page whose figures are
@@ -15,7 +15,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const SOURCE = 'https://netresearch.github.io/maint/data/latest.json';
+const SOURCE = 'https://lufox-digital.github.io/maint/data/latest.json';
 const OUT = join(__dirname, '..', 'src', 'data', 'impact.json');
 
 /** Figures the hub is allowed to show, and where each one comes from. */
@@ -73,7 +73,7 @@ async function main() {
 
   const output = {
     source: SOURCE,
-    dashboard: 'https://netresearch.github.io/maint/',
+    dashboard: 'https://lufox-digital.github.io/maint/',
     // The value Date produced from the fetched string, not the string itself.
     generated_at: new Date(generatedAt).toISOString(),
     fetched_at: new Date().toISOString(),

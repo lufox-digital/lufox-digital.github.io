@@ -7,7 +7,7 @@ export type Lang = keyof typeof languages;
 
 /** English serves the bare root, so the org's strongest URL stays the canonical one. */
 export const defaultLang: Lang = 'en';
-export const site = 'https://netresearch.github.io';
+export const site = 'https://lufox-digital.github.io';
 
 /**
  * Localised route table. Both languages get real German/English path segments

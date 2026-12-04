@@ -15,7 +15,7 @@ TWO_YEARS_AGO.setFullYear(TWO_YEARS_AGO.getFullYear() - 2);
 function fetchRepos() {
   // Build-time script — all commands use hardcoded values, no user input
   const raw = execSync(
-    'gh api orgs/netresearch/repos --paginate ' +
+    'gh api orgs/lufox-digital/repos --paginate ' +
     "--jq '.[] | {name, description, html_url, language, topics, stargazers_count, pushed_at, archived, fork, homepage}'",
     { encoding: 'utf-8', maxBuffer: 10 * 1024 * 1024 }
   );
@@ -46,7 +46,7 @@ function fetchRepos() {
   for (const repo of repos) {
     try {
       const tag = execSync(
-        `gh api repos/netresearch/${repo.name}/releases/latest --jq '.tag_name'`,
+        `gh api repos/lufox-digital/${repo.name}/releases/latest --jq '.tag_name'`,
         { encoding: 'utf-8', stdio: 'pipe', timeout: 5000 }
       ).trim();
       if (tag) repo.latestRelease = tag;
@@ -69,7 +69,7 @@ function fetchRepos() {
     if (repoNames.has(name)) continue;
     try {
       const raw = execSync(
-        `gh api repos/netresearch/${name} --jq '{name, description, html_url, language, topics, stargazers_count, pushed_at, homepage}'`,
+        `gh api repos/lufox-digital/${name} --jq '{name, description, html_url, language, topics, stargazers_count, pushed_at, homepage}'`,
         { encoding: 'utf-8', stdio: 'pipe', timeout: 10000 },
       ).trim();
       const r = JSON.parse(raw);
@@ -86,7 +86,7 @@ function fetchRepos() {
       // Fetch latest release
       try {
         const tag = execSync(
-          `gh api repos/netresearch/${name}/releases/latest --jq '.tag_name'`,
+          `gh api repos/lufox-digital/${name}/releases/latest --jq '.tag_name'`,
           { encoding: 'utf-8', stdio: 'pipe', timeout: 5000 },
         ).trim();
         if (tag) repo.latestRelease = tag;
@@ -127,7 +127,7 @@ function fetchRepos() {
 function fetchReadme(repoName) {
   try {
     const readme = execSync(
-      `gh api repos/netresearch/${repoName}/readme --jq '.content'`,
+      `gh api repos/lufox-digital/${repoName}/readme --jq '.content'`,
       { encoding: 'utf-8', stdio: 'pipe', timeout: 10000 },
     ).trim();
     return Buffer.from(readme, 'base64').toString('utf-8');
@@ -209,11 +209,11 @@ function classifyBadge(alt, url) {
  * Fetch every org repo that publishes a GitHub Pages site, independent of the
  * repo-card filters (archived / no-description / stale), so long-lived live
  * sites still appear. Resolves the canonical URL (custom domain or
- * netresearch.github.io path) via the per-repo Pages API.
+ * lufox-digital.github.io path) via the per-repo Pages API.
  */
 function fetchLivePages() {
   const raw = execSync(
-    'gh api orgs/netresearch/repos --paginate ' +
+    'gh api orgs/lufox-digital/repos --paginate ' +
       "--jq '.[] | select(.has_pages == true and .archived == false) " +
       "| {name, description, html_url, homepage, pushed_at}'",
     { encoding: 'utf-8', maxBuffer: 10 * 1024 * 1024 },
@@ -225,21 +225,21 @@ function fetchLivePages() {
     .filter(Boolean)
     .map((line) => JSON.parse(line))
     // Skip the org root repo — that's this very site.
-    .filter((r) => r.name !== 'netresearch.github.io')
+    .filter((r) => r.name !== 'lufox-digital.github.io')
     .map((r) => {
       const page = {
         name: r.name,
         description: r.description || '',
         repoUrl: r.html_url,
         pushed_at: r.pushed_at,
-        url: `https://netresearch.github.io/${r.name}/`,
+        url: `https://lufox-digital.github.io/${r.name}/`,
       };
 
       // Resolve the authoritative Pages URL (honours custom CNAMEs and the
-      // org root page at netresearch.github.io/).
+      // org root page at lufox-digital.github.io/).
       try {
         const info = JSON.parse(
-          execSync(`gh api repos/netresearch/${r.name}/pages`, {
+          execSync(`gh api repos/lufox-digital/${r.name}/pages`, {
             encoding: 'utf-8',
             stdio: 'pipe',
             timeout: 10000,
