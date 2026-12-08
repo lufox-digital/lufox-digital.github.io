@@ -20,7 +20,14 @@ const OUT_DIR = join(ROOT, 'public', 'img');
 /** Pull the headlines out of the content module rather than restating them. */
 function headlines() {
   const source = readFileSync(join(ROOT, 'src/i18n/content.ts'), 'utf-8');
-  const matches = [...source.matchAll(/headline:\s*'([^']+)'/g)].map((m) => m[1]);
+  // The match is raw source text, so decode the \uXXXX escapes the module uses
+  // (e.g. a soft hyphen); otherwise the card prints the escape literally.
+  const matches = [...source.matchAll(/headline:\s*'([^']+)'/g)].map((m) =>
+    m[1].replace(/\\u([0-9a-fA-F]{4})/g, (_, hex) => String.fromCharCode(parseInt(hex, 16))),
+  );
+  if (matches.some((text) => text.includes('\\'))) {
+    throw new Error('build-og-image: a headline in src/i18n/content.ts holds an escape this script does not decode');
+  }
   if (matches.length < 2) {
     throw new Error('build-og-image: could not read both headlines from src/i18n/content.ts');
   }
