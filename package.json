@@ -18,20 +18,20 @@
     "predev": "node scripts/sync-site-shell.mjs"
   },
   "dependencies": {
-    "@fontsource/ibm-plex-sans": "^5.3.0",
-    "@fontsource/manrope": "^5.3.0",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "@fontsource/manrope": "^5.3.2",
     "@tailwindcss/vite": "^4.3.5",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
     "astro": "^7.4.0",
-    "js-yaml": "^5.5.0",
+    "js-yaml": "^5.5.1",
     "tailwindcss": "^4.2.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
     "@types/js-yaml": "^4.0.9",
     "axe-core": "^4.13.0",
-    "puppeteer": "^25.14.0",
+    "puppeteer": "^26.0.0",
     "typescript": "^6.0.3"
   }
 }
