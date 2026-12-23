@@ -1,11 +1,12 @@
 name: Auto-merge dependency PRs
 
 on:
-  # auto-merge only calls `gh pr merge` via the reusable with the base-repo
-  # token; it never checks out or runs PR head code, so pull_request_target
-  # (required for a write token on Dependabot/Renovate PRs) is safe here.
-  # labeled and auto_merge_enabled only take back a merge: they let a hold label
-  # (deps-no-automerge, deps-major) stop a pull request that is already armed.
+  # The called workflow approves, merges or holds a bot pull request with gh
+  # calls only. It never checks out or runs PR head code, so pull_request_target,
+  # which gives the job a write token, is safe here.
+  # labeled and auto_merge_enabled never start a merge: such a run only clears an
+  # armed request or a queue entry of a pull request with a hold label
+  # (deps-no-automerge, deps-major).
   pull_request_target: # zizmor: ignore[dangerous-triggers]
     types: [opened, synchronize, reopened, labeled, auto_merge_enabled]
 
