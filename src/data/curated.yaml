@@ -33,8 +33,8 @@
 - repo: t3x-cowriter
   facet: content-editing
   problem:
-    en: Draft and refine copy inside CKEditor instead of switching to a separate AI tool.
-    de: Texte direkt in CKEditor entwerfen und überarbeiten, statt in ein separates KI-Werkzeug zu wechseln.
+    en: Write, revise and translate copy and fill titles, SEO and social media fields inside TYPO3 instead of switching to a separate AI tool.
+    de: Texte direkt in TYPO3 schreiben, überarbeiten und übersetzen sowie Titel, SEO- und Social-Media-Felder füllen, statt in ein separates KI-Werkzeug zu wechseln.
 
 - repo: t3x-rte_ckeditor_image
   facet: content-editing
