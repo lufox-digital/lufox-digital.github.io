@@ -173,8 +173,8 @@
     en: Editorial assistance
     de: Redaktionelle Assistenz
   summary:
-    en: Draft and revise content inside CKEditor through nr-llm. Requires a compatible TYPO3 and nr-llm installation.
-    de: Entwürfe und Überarbeitungen direkt in CKEditor über nr-llm. Benötigt eine kompatible TYPO3- und nr-llm-Installation.
+    en: Write, revise and translate content with AI, and get suggestions for page titles, URLs, SEO and social media texts. Runs on nr-llm.
+    de: Inhalte mit KI schreiben, überarbeiten und übersetzen, dazu Vorschläge für Seitentitel, URLs, SEO- und Social-Media-Texte. Läuft über nr-llm.
   suited_for:
     en: Editorial teams using TYPO3 13.4 or 14.3 and PHP 8.2 or newer.
     de: Redaktionsteams mit TYPO3 13.4 oder 14.3 und PHP ab 8.2.
