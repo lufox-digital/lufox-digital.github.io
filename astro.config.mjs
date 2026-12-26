@@ -9,6 +9,8 @@ export default defineConfig({
     // the organisation's strongest URL stays canonical, so /en/ forwards there
     // rather than becoming a second, competing English page.
     '/en/': '/',
+    // GitHub Pages does not redirect the site of a renamed repository.
+    '/typo3_http_guard/': 'https://lufox-digital.github.io/t3x-lf-http-guard/',
   },
   vite: {
     plugins: [tailwindcss()],
